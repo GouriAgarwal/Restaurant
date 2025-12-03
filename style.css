@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fdfdfd;
+  color: #333;
+}
+
+header {
+  background: #8B0000;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  padding: 2rem;
+}
+
+.menu-item {
+  border-bottom: 1px solid #ccc;
+  padding: 1rem 0;
+}
+
+.menu-item span {
+  float: right;
+  font-weight: bold;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+}
+
+form input, form textarea, form button {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+}
+
+button {
+  background: #8B0000;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #A52A2A;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
